@@ -1,6 +1,7 @@
 import { Link, useLocation } from "wouter";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import logoUrl from "@/assets/clogo.png";
 
 export function Header() {
   const [location] = useLocation();
@@ -17,7 +18,7 @@ export function Header() {
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
         <div className="flex items-center gap-8">
           <Link href="/">
-            <img src="/src/assets/clogo.png" alt="Comet Logo" className="h-8 w-auto" />
+            <img src={logoUrl} alt="Comet Logo" className="h-8 w-auto" />
           </Link>
 
           <nav className="hidden md:flex items-center space-x-6">
